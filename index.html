@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-block">
+        <span class="brand-icon">⏱️</span>
+        <div>
+          <h1>Stopwatch</h1>
+          <p>Track time accurately with laps, pause, resume, and reset controls.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <section class="timer-panel">
+        <div class="timer-display" id="time-display">00:00:00.000</div>
+        <div class="button-row">
+          <button id="start-btn" class="btn btn-primary">Start</button>
+          <button id="pause-btn" class="btn btn-secondary hidden">Pause</button>
+          <button id="resume-btn" class="btn btn-secondary hidden">Resume</button>
+          <button id="lap-btn" class="btn btn-tertiary hidden">Lap</button>
+          <button id="reset-btn" class="btn btn-tertiary">Reset</button>
+        </div>
+      </section>
+
+      <section class="laps-panel">
+        <div class="laps-header">
+          <h2>Lap Times</h2>
+          <p>Recorded laps appear here as you capture them.</p>
+        </div>
+        <ul class="laps-list" id="laps-list">
+          <li class="empty-state">No laps yet. Press <strong>Lap</strong> to start saving times.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
